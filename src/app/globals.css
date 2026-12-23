@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette: deep navy, matching the proposal's visual identity. */
+  --color-brand-50: #eef4fa;
+  --color-brand-100: #d9e7f5;
+  --color-brand-600: #1f4e79;
+  --color-brand-700: #173b5c;
+}
+
+:root {
+  color-scheme: light;
+}
