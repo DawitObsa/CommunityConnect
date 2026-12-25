@@ -3,10 +3,9 @@ import { navItems } from "@/lib/navigation";
 import { getLevel } from "@/lib/terminology";
 
 describe("navigation", () => {
-  it("marks exactly one item active, and it is the overview at the root", () => {
+  it("activates only the routes that exist", () => {
     const active = navItems.filter((item) => item.status === "active");
-    expect(active).toHaveLength(1);
-    expect(active[0]).toMatchObject({ label: "Overview", href: "/" });
+    expect(active.map((item) => item.href)).toEqual(["/", "/organizations"]);
   });
 
   it("uses unique, absolute route paths", () => {

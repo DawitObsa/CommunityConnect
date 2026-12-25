@@ -9,6 +9,11 @@ const messages = {
   "signed-out": "You have signed out.",
   "password-updated": "Your password was updated.",
   saved: "Your changes were saved.",
+  denied: "You do not have permission to do that, or it is no longer available.",
+  duplicate: "That already exists.",
+  invalid: "That change is not allowed. Check the values; an organization must keep one super administrator.",
+  joined: "You have joined the organization.",
+  rejected: "You declined the invitation.",
   failed: "Something went wrong. Please try again.",
   unavailable: "Sign-in is not available because the authentication service is not configured.",
 } as const;

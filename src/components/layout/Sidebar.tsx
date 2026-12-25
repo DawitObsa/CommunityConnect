@@ -1,8 +1,12 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { siteConfig } from "@/lib/config/site";
 import { navItems } from "@/lib/navigation";
 
 export function Sidebar() {
+  const path = usePathname() ?? "/";
   return (
     <aside className="border-b border-slate-200 bg-white lg:sticky lg:top-0 lg:h-screen lg:w-64 lg:shrink-0 lg:border-b-0 lg:border-r">
       <div className="flex items-center gap-3 px-5 py-4 lg:py-6">
@@ -25,8 +29,8 @@ export function Sidebar() {
               {item.status === "active" ? (
                 <Link
                   href={item.href}
-                  aria-current="page"
-                  className="block whitespace-nowrap rounded-md bg-brand-50 px-3 py-2 text-sm font-medium text-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
+                  aria-current={(item.href === "/" ? path === "/" : path.startsWith(item.href)) ? "page" : undefined}
+                  className="block whitespace-nowrap rounded-md px-3 py-2 text-sm font-medium text-slate-700 aria-[current=page]:bg-brand-50 aria-[current=page]:text-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
                 >
                   {item.label}
                 </Link>

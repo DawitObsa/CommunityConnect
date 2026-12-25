@@ -28,7 +28,8 @@ export async function proxy(request: NextRequest) {
   if (signedIn || isPublicPath(request.nextUrl.pathname)) return response;
 
   const login = new URL("/login", request.url);
-  if (request.nextUrl.pathname !== "/") login.searchParams.set("next", request.nextUrl.pathname);
+  const { pathname, search } = request.nextUrl;
+  if (pathname !== "/") login.searchParams.set("next", pathname === "/invite" ? pathname + search : pathname);
   const redirect = NextResponse.redirect(login);
   response.cookies.getAll().forEach((cookie) => redirect.cookies.set(cookie));
   return redirect;

@@ -12,8 +12,8 @@ export const navItems: NavItem[] = [
   { label: getLevel("member").plural, href: "/members", status: "planned" },
   {
     label: `${getLevel("clan").plural} & ${getLevel("subClan").plural}`,
-    href: "/clans",
-    status: "planned",
+    href: "/organizations",
+    status: "active",
   },
   { label: getLevel("family").plural, href: "/families", status: "planned" },
   { label: `${getLevel("family").label} tree`, href: "/family-tree", status: "planned" },
