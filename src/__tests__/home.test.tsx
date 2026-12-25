@@ -1,9 +1,9 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
-import OverviewPage from "@/app/page";
+import { Overview } from "@/components/dashboard/Overview";
 import { hierarchyLevels } from "@/lib/terminology";
 
-const html = renderToStaticMarkup(<OverviewPage />);
+const html = renderToStaticMarkup(<Overview />);
 
 describe("overview page", () => {
   it("has a single top-level heading", () => {

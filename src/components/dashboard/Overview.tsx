@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { siteConfig } from "@/lib/config/site";
 import { getLevel } from "@/lib/terminology";
 
-export default function OverviewPage() {
+export function Overview() {
   const clan = getLevel("clan").plural;
   const subClan = getLevel("subClan").plural;
 

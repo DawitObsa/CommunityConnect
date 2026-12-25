@@ -9,12 +9,12 @@ export const setupItems: SetupItem[] = [
   },
   {
     name: "Database (Supabase PostgreSQL)",
-    detail: "Not connected. Planned for a later phase.",
+    detail: "Schema and access rules written and tested locally. Not connected to Supabase.",
     complete: false,
   },
   {
     name: "Authentication and roles",
-    detail: "Not implemented. There are no accounts or permissions yet.",
+    detail: "Sign-in is built. Not yet tested against a live Supabase project.",
     complete: false,
   },
   {
